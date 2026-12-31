@@ -1,0 +1,21 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# React Native / Node
+node_modules/
+.expo/
+dist/
+coverage/
+*.log
+
+# Secrets and local files
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+.DS_Store
