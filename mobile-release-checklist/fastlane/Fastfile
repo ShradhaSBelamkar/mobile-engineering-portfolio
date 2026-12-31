@@ -1,0 +1,16 @@
+# Example only: credentials and signing material belong in CI secrets, never in git.
+default_platform(:android)
+
+platform :android do
+  desc "Build and upload an internal-track Android release"
+  lane :internal do
+    gradle(task: "bundle", build_type: "Release")
+    upload_to_play_store(
+      track: "internal",
+      aab: "app/build/outputs/bundle/release/app-release.aab",
+      skip_upload_metadata: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true
+    )
+  end
+end
