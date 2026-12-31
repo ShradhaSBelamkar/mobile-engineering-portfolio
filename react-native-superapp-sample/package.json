@@ -1,0 +1,19 @@
+{
+  "name": "react-native-superapp-sample",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "test": "jest", "typecheck": "tsc --noEmit" },
+  "dependencies": {
+    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/native-stack": "^7.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/react": "^18.3.0",
+    "jest": "^29.7.0",
+    "typescript": "^5.6.0"
+  }
+}
