@@ -1,5 +1,8 @@
 # Mobile Release Checklist & Playbook
 
+
+![UI look](docs/ui-look.png)
+
 A practical release playbook based on mobile release-management experience:
 predictable trains, staged rollout, observable health and a rehearsed rollback.
 
