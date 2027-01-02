@@ -1,5 +1,8 @@
 # React Native SuperApp Sample
 
+
+![UI look](docs/ui-look.png)
+
 A compact, original TypeScript sample showing modular SuperApp-style feature
 boundaries, React Navigation, Redux Toolkit state, a typed native bridge and Jest tests.
 
