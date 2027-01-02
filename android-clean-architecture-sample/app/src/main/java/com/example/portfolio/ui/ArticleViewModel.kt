@@ -4,14 +4,12 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.portfolio.domain.Article
 import com.example.portfolio.domain.ArticleRepository
-import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 data class ArticleUiState(val loading: Boolean = true, val articles: List<Article> = emptyList(), val error: String? = null)
 
-@HiltViewModel
 class ArticleViewModel @Inject constructor(private val repository: ArticleRepository) : ViewModel() {
     private val error = MutableStateFlow<String?>(null)
     val state: StateFlow<ArticleUiState> = combine(repository.observeArticles(), error) { articles, message ->
