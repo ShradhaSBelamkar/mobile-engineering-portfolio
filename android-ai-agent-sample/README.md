@@ -1,5 +1,8 @@
 # Android AI Agent Sample
 
+
+![UI look](docs/ui-look.png)
+
 A small Kotlin sample showing how a mobile AI agent can plan a task, pick a tool,
 run it, and explain the result — without hiding the steps from the user.
 
