@@ -1,7 +1,7 @@
 # Android Clean Architecture Sample
 
 A compact, original sample showing how I structure an Android feature with
-Clean Architecture, MVVM, Jetpack Compose, Coroutines/Flow, Hilt, Room and Retrofit.
+Clean Architecture, MVVM, Jetpack Compose, Coroutines/Flow, Dagger, Room and Retrofit.
 
 > Portfolio sample only — not production or client code.
 
@@ -23,7 +23,7 @@ flowchart LR
 - **Domain layer** has no Android dependencies and is unit-testable.
 - **Room is the single source of truth**; network responses update the cache.
 - **StateFlow** exposes immutable UI state; one-off events use a separate flow.
-- **Hilt** wires dependencies at the app boundary, not inside business logic.
+- **Dagger** wires dependencies at the app boundary, not inside business logic.
 - Errors are modelled explicitly instead of leaking exceptions into the UI.
 
 ## Structure
@@ -33,6 +33,6 @@ app/src/main/java/com/example/portfolio/
   data/        Retrofit, Room, repository implementation
   domain/      Models, repository contract, use cases
   ui/          Compose screen and ViewModel
-  di/          Hilt modules
+  di/          Dagger component and modules
 app/src/test/  ViewModel and use-case tests
 ```
