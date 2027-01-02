@@ -1,5 +1,8 @@
 # Mobile Performance Case Study — APK Size Optimisation
 
+
+![UI look](docs/ui-look.png)
+
 A documented case study based on a result from my résumé: **APK size reduced by 50%, from 60 MB to 30 MB**. This repository contains the method, budgets and checklists — not employer code or assets.
 
 ## Why size matters
