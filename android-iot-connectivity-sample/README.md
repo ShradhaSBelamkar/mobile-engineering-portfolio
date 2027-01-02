@@ -1,5 +1,8 @@
 # Android IoT Connectivity Sample
 
+
+![UI look](docs/ui-look.png)
+
 Original portfolio sample demonstrating BLE / Wi-Fi / IoT connectivity architecture for Android, informed by connected-device product experience. **Not client, employer or production code**; all device names, UUIDs and payloads are illustrative.
 
 ## What it shows
