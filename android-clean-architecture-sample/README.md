@@ -1,5 +1,8 @@
 # Android Clean Architecture Sample
 
+
+![UI look](docs/ui-look.png)
+
 A compact, original sample showing how I structure an Android feature with
 Clean Architecture, MVVM, Jetpack Compose, Coroutines/Flow, Dagger, Room and Retrofit.
 
