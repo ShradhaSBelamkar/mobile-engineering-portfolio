@@ -13,6 +13,11 @@ data class ArticleEntity(@PrimaryKey val id: String, val title: String, val summ
 
 data class ArticleDto(val id: String, val title: String, val summary: String)
 
+@Database(entities = [ArticleEntity::class], version = 1, exportSchema = false)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun articleDao(): ArticleDao
+}
+
 interface ArticleApi { @GET("articles") suspend fun articles(): List<ArticleDto> }
 
 @Dao
